@@ -1,0 +1,3 @@
+C:/Personal/Proyectos/Proyectos/DSA_IA_Solver V2/build/CMakeFiles/dsa_solver.dir
+C:/Personal/Proyectos/Proyectos/DSA_IA_Solver V2/build/CMakeFiles/edit_cache.dir
+C:/Personal/Proyectos/Proyectos/DSA_IA_Solver V2/build/CMakeFiles/rebuild_cache.dir

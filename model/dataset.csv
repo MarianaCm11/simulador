@@ -1,0 +1,531 @@
+﻿texto,clase
+Necesito organizar una lista de numeros de la forma mas rapida usando un pivote,QUICK_SORT
+Quiero ordenar mis datos con el algoritmo quick store,QUICK_SORT
+Acomodar un arreglo grande dividiendolo en menores y mayores,QUICK_SORT
+Implementar una particion de elementos para ordenamiento rapido,QUICK_SORT
+Como hago un quiksort en c++ para mil elementos,QUICK_SORT
+Algoritmo que usa un pivote para separar valores altos de bajos,QUICK_SORT
+Necesito el metodo de ordenacion mas veloz basado en recursividad,QUICK_SORT
+Ordenar un vector de enteros de forma eficiente con particiones,QUICK_SORT
+Implementar la logica de pivote central para acomodar nombres,QUICK_SORT
+Hacer un programa que use quickstore para una lista de precios,QUICK_SORT
+Cual es el codigo para el ordenamiento rapido por pivote,QUICK_SORT
+Acomodar datos de mayor a menor con eficiencia n log n,QUICK_SORT
+Programar un metodo que divida el arreglo segun un eje,QUICK_SORT
+El usuario ingresa numeros y el programa los ordena rapido,QUICK_SORT
+Quiero usar la estrategia de particionamiento de hoare,QUICK_SORT
+Implementar cuik sort para un inventario de productos,QUICK_SORT
+Ordenar alfabeticamente una lista de usuarios muy larga,QUICK_SORT
+Metodo de ordenamiento que elige un elemento como guia,QUICK_SORT
+Hacer que el programa decida el mejor pivote para ordenar,QUICK_SORT
+Optimizar la busqueda mediante un ordenamiento rapido previo,QUICK_SORT
+Escribir una funcion recursiva de quick sort,QUICK_SORT
+Ordenar un array de flotantes usando particion,QUICK_SORT
+Necesito ordenar registros por fecha rapidamente,QUICK_SORT
+Como funciona el pivote en el algoritmo quickstore,QUICK_SORT
+Realizar un ordenamiento de tipo divide y venceras veloz,QUICK_SORT
+Codigo en c++ para ordenar un vector con pivote aleatorio,QUICK_SORT
+Acomodar puntajes de un juego de mayor a menor rapido,QUICK_SORT
+Implementar el algoritmo de ordenamiento por particion,QUICK_SORT
+Organizar las calificaciones de los alumnos con rapidez,QUICK_SORT
+Crear un script que ordene una lista de 5000 numeros,QUICK_SORT
+Uso de punteros para intercambiar valores en quick sort,QUICK_SORT
+Algoritmo de clasificacion rapida para estructuras de datos,QUICK_SORT
+Como se implementa el proceso de particion en un arreglo,QUICK_SORT
+Programar el metodo quick store paso a paso,QUICK_SORT
+Ordenar una lista de strings de forma eficiente,QUICK_SORT
+Diferencia entre ordenamiento burbuja y quick sort rapido,QUICK_SORT
+Hacer un programa que reciba datos y use un pivote para ordenar,QUICK_SORT
+Optimizar el tiempo de ejecucion con ordenamiento de pivote,QUICK_SORT
+Acomodar direcciones ip de menor a mayor rapidamente,QUICK_SORT
+Estructura de un quicksort recursivo en c++,QUICK_SORT
+Necesito acomodar mis archivos por tamaÃ±o usando ia,QUICK_SORT
+Implementar una funcion que ordene vectores dinamicos,QUICK_SORT
+Uso de particionamiento para arreglos desordenados,QUICK_SORT
+Como elegir el mejor pivote en un quick sort,QUICK_SORT
+Acomodar una lista de ids de clientes rapidamente,QUICK_SORT
+Programar un clasificador rapido de elementos numericos,QUICK_SORT
+Hacer un algoritmo de ordenamiento que no use mucha memoria,QUICK_SORT
+Organizar un conjunto de datos masivo con quickstore,QUICK_SORT
+Explicar el funcionamiento del pivote en ordenamiento,QUICK_SORT
+Script de c++ para organizar datos mediante particion,QUICK_SORT
+Necesito el algoritmo de mezcla para mis datos,MERGE_SORT
+Quiero ordenar mis datos con el metodo mech stor,MERGE_SORT
+Dividir una lista a la mitad y luego unirla ordenadamente,MERGE_SORT
+Implementar divide y venceras para organizar nombres,MERGE_SORT
+Como hago un merge sort recursivo en c++,MERGE_SORT
+Algoritmo que combina sublistas ya ordenadas,MERGE_SORT
+Necesito el metodo de ordenacion estable mas eficiente,MERGE_SORT
+Ordenar un vector de enteros usando mech stor,MERGE_SORT
+Implementar la logica de fusion de arreglos para acomodar datos,MERGE_SORT
+Hacer un programa que use merge sort para una lista de precios,MERGE_SORT
+Cual es el codigo para el ordenamiento por mezcla,MERGE_SORT
+Acomodar datos de mayor a menor con eficiencia n log n,MERGE_SORT
+Programar un metodo que divida el arreglo hasta que sea de un elemento,MERGE_SORT
+El usuario ingresa numeros y el programa los mezcla para ordenar,MERGE_SORT
+Quiero usar la estrategia de mezcla de archivos grandes,MERGE_SORT
+Implementar merg sort para un inventario de productos,MERGE_SORT
+Ordenar alfabeticamente una lista de usuarios usando fusion,MERGE_SORT
+Metodo de ordenamiento que une dos partes divididas,MERGE_SORT
+Hacer que el programa use recursion para mezclar listas,MERGE_SORT
+Optimizar el ordenamiento mediante una mezcla eficiente,MERGE_SORT
+Escribir una funcion recursiva de mech stor,MERGE_SORT
+Ordenar un array de flotantes usando merge,MERGE_SORT
+Necesito ordenar registros por fecha usando mezcla de listas,MERGE_SORT
+Como funciona la funcion merge en el algoritmo mech stor,MERGE_SORT
+Realizar un ordenamiento de tipo divide y venceras con mezcla,MERGE_SORT
+Codigo en c++ para ordenar un vector con fusion de nodos,MERGE_SORT
+Acomodar puntajes de un juego uniendo subarreglos,MERGE_SORT
+Implementar el algoritmo de ordenamiento por mezcla estable,MERGE_SORT
+Organizar las calificaciones de los alumnos dividiendo el grupo,MERGE_SORT
+Crear un script que ordene una lista uniendo partes pequeÃ±as,MERGE_SORT
+Uso de punteros para combinar listas en merge sort,MERGE_SORT
+Algoritmo de clasificacion por fusion para estructuras de datos,MERGE_SORT
+Como se implementa el proceso de union en un arreglo,MERGE_SORT
+Programar el metodo mech stor paso a paso,MERGE_SORT
+Ordenar una lista de strings de forma recursiva con mezcla,MERGE_SORT
+Diferencia entre ordenamiento rapido y mech stor de mezcla,MERGE_SORT
+Hacer un programa que reciba datos y los fusione en orden,MERGE_SORT
+Optimizar el tiempo de ejecucion con ordenamiento por fusion,MERGE_SORT
+Acomodar direcciones ip usando el metodo de mezcla,MERGE_SORT
+Estructura de un merge sort recursivo en c++,MERGE_SORT
+Necesito acomodar mis archivos uniendo sublistas,MERGE_SORT
+Implementar una funcion que fusione vectores dinamicos,MERGE_SORT
+Uso de recursion para arreglos muy desordenados con mezcla,MERGE_SORT
+Como dividir un arreglo a la mitad para ordenarlo,MERGE_SORT
+Acomodar una lista de ids de clientes usando fusion,MERGE_SORT
+Programar un clasificador por mezcla de elementos numericos,MERGE_SORT
+Hacer un algoritmo de ordenamiento estable que use mezcla,MERGE_SORT
+Organizar un conjunto de datos masivo con mech stor,MERGE_SORT
+Explicar el funcionamiento de la fusion en ordenamiento,MERGE_SORT
+Script de c++ para organizar datos mediante merge,MERGE_SORT
+Estructura donde el ultimo en entrar es el primero en salir,STACK
+Implementar una pila de datos en c++,STACK
+Necesito un sistema de deshacer para mi programa,STACK
+Gestionar el historial de navegacion tipo lifo,STACK
+Como funciona el tope de una pila,STACK
+Apilar elementos y quitarlos en orden inverso,STACK
+Crear una estructura para revertir acciones de usuario,STACK
+Hacer un pop a una estructura de datos,STACK
+Simular una pila de platos para un juego,STACK
+Evaluar expresiones matematicas usando una pila,STACK
+Guardar estados temporales en una pila de ejecucion,STACK
+Implementar funciones push y pop,STACK
+Necesito una estructura lifo para mi tarea,STACK
+Como manejar el tope de una pila de enteros,STACK
+Estructura de datos para el boton de atras en un navegador,STACK
+Crear un buffer de tipo pila,STACK
+Desapilar un elemento para procesarlo,STACK
+Algoritmo para verificar parentesis balanceados,STACK
+Gestionar la memoria usando una pila de llamadas,STACK
+Programar una clase pila con herencia,STACK
+Estructura para invertir una cadena de texto,STACK
+Almacenar datos en el tope de la estructura,STACK
+Diferencia entre cola fifo y pila lifo,STACK
+Usar una pila para resolver un laberinto,STACK
+Implementar una pila dinamica con nodos,STACK
+Necesito guardar numeros y sacarlos al reves,STACK
+Que es un stack overflow en mi programa,STACK
+Crear una pila de libros virtual,STACK
+Funcion para ver si la pila esta vacia,STACK
+Como implementar un stack en c++ desde cero,STACK
+Guardar punteros en una pila de objetos,STACK
+Uso de pilas en el manejo de interrupciones,STACK
+Invertir una lista usando una pila temporal,STACK
+Programar un algoritmo de evaluacion de postfijo,STACK
+Poner elementos uno encima de otro en memoria,STACK
+Gestionar una pila de tareas pendientes de revertir,STACK
+Estructura para el manejo de recursion manual,STACK
+Como obtener el elemento superior de la pila,STACK
+Crear un sistema de control de versiones simple con pilas,STACK
+Estructura lineal que solo permite acceso por un extremo,STACK
+Implementar una pila usando arreglos fijos,STACK
+AÃ±adir un valor al tope de mi stack,STACK
+Quitar el ultimo dato ingresado,STACK
+Manejo de estados en un motor de videojuegos con pilas,STACK
+Estructura de datos para parsear codigo,STACK
+Como evitar que mi pila se llene demasiado,STACK
+Codigo de c++ para una pila de caracteres,STACK
+Simulacion de una pila de llamadas recursivas,STACK
+Metodo para limpiar todos los datos de la pila,STACK
+Crear una estructura para el algoritmo de la ruta mas corta con pilas,STACK
+Estructura donde el primero en entrar es el primero en salir,QUEUE
+Implementar una cola de datos en c++,QUEUE
+Necesito un sistema para gestionar turnos de espera,QUEUE
+Gestionar una fila de impresion tipo fifo,QUEUE
+Como funciona el frente de una cola,QUEUE
+Formar elementos y sacarlos en el mismo orden de llegada,QUEUE
+Crear una estructura para turnos de clientes en un banco,QUEUE
+Hacer un desencolar a una estructura de datos,QUEUE
+Simular una fila de supermercado para un juego,QUEUE
+Gestionar mensajes en un servidor usando una cola,QUEUE
+Guardar tareas en una cola de procesamiento,QUEUE
+Implementar funciones enqueue y dequeue,QUEUE
+Necesito una estructura fifo para mi tarea,QUEUE
+Como manejar el final de una cola de enteros,QUEUE
+Estructura de datos para una lista de reproduccion de musica,QUEUE
+Crear un buffer de tipo cola para datos,QUEUE
+Sacar el primer elemento ingresado para procesarlo,QUEUE
+Algoritmo para gestionar trafico de red con colas,QUEUE
+Gestionar procesos en el sistema operativo por orden,QUEUE
+Programar una clase cola con herencia y polimorfismo,QUEUE
+Estructura para organizar pedidos de comida por llegada,QUEUE
+Almacenar datos al final de la estructura y sacarlos al inicio,QUEUE
+Diferencia entre pila lifo y cola fifo,QUEUE
+Usar una cola para recorrido en anchura de un grafo,QUEUE
+Implementar una cola dinamica con nodos y punteros,QUEUE
+Necesito guardar numeros y sacarlos tal cual llegaron,QUEUE
+Como evitar el desbordamiento de una cola circular,QUEUE
+Crear una cola de descarga de archivos secuencial,QUEUE
+Funcion para ver si la cola esta vacia o llena,QUEUE
+Como implementar un queue en c++ desde cero,QUEUE
+Guardar punteros en una cola de objetos complejos,QUEUE
+Uso de colas en el manejo de paquetes de internet,QUEUE
+Mantener el orden de entrada en una lista temporal,QUEUE
+Programar un algoritmo de gestion de turnos medicos,QUEUE
+Poner elementos uno tras otro para su atencion,QUEUE
+Gestionar una fila de tareas de renderizado grafico,QUEUE
+Estructura para el manejo de eventos en orden cronologico,QUEUE
+Como obtener el elemento frontal sin sacarlo de la cola,QUEUE
+Crear un sistema de mensajeria simple con colas de texto,QUEUE
+Estructura lineal que permite insertar al final y sacar al frente,QUEUE
+Implementar una cola usando arreglos circulares fijos,QUEUE
+AÃ±adir un valor al final de mi queue de enteros,QUEUE
+Quitar el primer dato que fue ingresado al sistema,QUEUE
+Manejo de acciones en un motor de videojuegos con colas,QUEUE
+Estructura de datos para planificacion de tareas de cpu,QUEUE
+Como evitar que mi cola de datos crezca indefinidamente,QUEUE
+Codigo de c++ para una cola de caracteres simple,QUEUE
+Simulacion de una fila de espera para comprar boletos,QUEUE
+Metodo para vaciar todos los datos de la cola de espera,QUEUE
+Crear una estructura para el procesamiento por lotes con colas,QUEUE
+Crear una lista enlazada simple en c++,LINKED_LIST
+Como conectar nodos mediante punteros,LINKED_LIST
+Necesito una estructura de datos dinamica con nodos,LINKED_LIST
+Insertar un elemento en cualquier posicion de una lista,LINKED_LIST
+Como funciona el puntero al siguiente en una lista,LINKED_LIST
+Implementar una lista enlazada doble para ir adelante y atras,LINKED_LIST
+Borrar un nodo especifico de una cadena de datos,LINKED_LIST
+Estructura de datos que no usa memoria contigua,LINKED_LIST
+Diferencia entre un arreglo y una lista enlazada,LINKED_LIST
+Crear una lista circular de nodos,LINKED_LIST
+Como recorrer una lista enlazada de principio a fin,LINKED_LIST
+Uso de memoria dinamica para guardar elementos sueltos,LINKED_LIST
+Programar el metodo de insercion al inicio de la lista,LINKED_LIST
+Necesito una lista enlasada para mi proyecto,LINKED_LIST
+Como apuntar al siguiente nodo en una estructura,LINKED_LIST
+Hacer una lista de nodos con puntero al anterior,LINKED_LIST
+Gestionar una coleccion de objetos usando enlaces,LINKED_LIST
+Implementar una lista enlazada en c++ paso a paso,LINKED_LIST
+Como saber si una lista de nodos esta vacia,LINKED_LIST
+Buscar un valor recorriendo punteros uno a uno,LINKED_LIST
+Estructura lineal donde los elementos estan dispersos,LINKED_LIST
+Crear una clase nodo con dato y puntero,LINKED_LIST
+Enlazar elementos de forma manual con punteros,LINKED_LIST
+Como invertir una lista enlazada de nodos,LINKED_LIST
+Insertar un nodo despues de otro valor dado,LINKED_LIST
+Hacer una lista de tareas donde cada una apunta a la siguiente,LINKED_LIST
+Gestionar memoria con listas enlazadas simples,LINKED_LIST
+Programar el borrado del ultimo nodo de la lista,LINKED_LIST
+Ventajas de usar listas enlazadas sobre vectores,LINKED_LIST
+Implementar una lista doblemente enlazada en c++,LINKED_LIST
+Como funciona el puntero head o cabeza de la lista,LINKED_LIST
+Crear una cadena de enteros usando nodos enlazados,LINKED_LIST
+Recorrer una lista doble de atras hacia adelante,LINKED_LIST
+Problemas de memoria al no borrar nodos de una lista,LINKED_LIST
+Hacer un algoritmo para contar elementos en una lista,LINKED_LIST
+Uso de punteros nulos para marcar el fin de la lista,LINKED_LIST
+Conectar varios objetos mediante una lista de enlaces,LINKED_LIST
+Insertar un elemento al final de una lista de nodos,LINKED_LIST
+Estructura de datos flexible para insertar y borrar rapido,LINKED_LIST
+Como enlazar dos listas en una sola cadena,LINKED_LIST
+Crear un programa que gestione alumnos con listas enlazadas,LINKED_LIST
+Definir un struct para un nodo de lista simple,LINKED_LIST
+Como moverte entre nodos usando el operador flecha,LINKED_LIST
+Programar la busqueda de un elemento en una lista dinamica,LINKED_LIST
+Uso de listas enlazadas para representar polinomios,LINKED_LIST
+Como evitar fugas de memoria en listas de nodos,LINKED_LIST
+Hacer una lista enlazada con herencia y polimorfismo,LINKED_LIST
+Explicar el concepto de nodo en estructuras de datos,LINKED_LIST
+Como crear una lista de punteros a objetos,LINKED_LIST
+Implementar un iterador simple para una lista enlazada,LINKED_LIST
+Crear un arbol binario de busqueda en c++,BST
+Como insertar un nodo en un arbol ordenado,BST
+Necesito una estructura jerarquica para buscar rapido,BST
+Implementar un bst con punteros izquierda y derecha,BST
+Como funciona la raiz de un arbol binario,BST
+Buscar un valor de forma eficiente en una estructura de ramas,BST
+Eliminar un nodo hoja de un arbol ordenado,BST
+Estructura de datos donde los menores van a la izquierda,BST
+Diferencia entre un arbol general y uno binario,BST
+Como recorrer un arbol en inorden para ver los datos,BST
+Recorrido preorden de una estructura jerarquica,BST
+Hacer un postorden para liberar memoria de un arbol,BST
+Necesito un arbol de busqueda para mi proyecto de c++,BST
+Como balancear un arbol binario simple,BST
+Estructura de ramas donde los mayores estan a la derecha,BST
+Programar la busqueda de un elemento en un bst,BST
+Como saber la altura de un arbol de nodos,BST
+Implementar un arbol binario desde cero,BST
+Gestionar datos jerarquicos usando nodos y ramas,BST
+Como encontrar el valor minimo en un arbol de busqueda,BST
+Encontrar el maximo en la rama derecha de un arbol,BST
+Crear una clase arbol con herencia y polimorfismo,BST
+Estructura de datos para representar un organigrama,BST
+Como contar las hojas de un arbol binario,BST
+Uso de recursion para insertar en un bst,BST
+Definir un struct para un nodo de arbol con dos hijos,BST
+Como imprimir un arbol binario por niveles,BST
+Estructura para organizar archivos en carpetas jerarquicas,BST
+Implementar un arbol de decision simple,BST
+Como verificar si un arbol esta vacio,BST
+Programa para buscar nombres en un arbol ordenado,BST
+Uso de punteros para crear ramas de un arbol,BST
+Algoritmo para buscar una llave en un arbol binario,BST
+Como moverte entre nodos padres e hijos,BST
+Crear un arbol de busqueda con tipos de datos genericos,BST
+Explicar el concepto de nodo raiz y nodo hijo,BST
+Como validar si un arbol es binario de busqueda,BST
+Hacer un programa que gestione una base de datos con bst,BST
+Buscar un id de cliente en una estructura de arbol,BST
+Como funciona el algoritmo de insercion recursiva en ramas,BST
+Programar el borrado de un nodo con dos hijos,BST
+Estructura de datos no lineal para busquedas logaritmicas,BST
+Como visualizar un arbol binario en consola,BST
+Implementar un arbol de busqueda para organizar palabras,BST
+Uso de arboles en la optimizacion de juegos,BST
+Como calcular el factor de equilibrio de un nodo,BST
+Crear una estructura de arbol para expresiones matematicas,BST
+Programar un buscador de numeros eficiente con bst,BST
+Como enlazar nodos para formar una estructura de arbol,BST
+Algoritmo para encontrar el ancestro comun en un arbol,BST
+Resolver el acertijo de las torres de hanoi,HANOI
+Como mover discos entre tres postes de forma recursiva,HANOI
+Necesito el codigo para las torres de janohi,HANOI
+Algoritmo para pasar n discos de un poste a otro,HANOI
+Reglas de las torres de hanoi para mover platos,HANOI
+Como implementar el juego de los tres postes en c++,HANOI
+Resolver el problema de hanoi con cuatro discos,HANOI
+Mover una pila de discos sin poner uno mayor sobre uno menor,HANOI
+Cual es el algoritmo recursivo de hanoi,HANOI
+Necesito solucionar el reto de las torres de janohi,HANOI
+Programa que imprima los pasos para mover discos de hanoi,HANOI
+Como resolver el acertijo de las varillas y los platos,HANOI
+Cuantos movimientos se necesitan para hanoi con n discos,HANOI
+Algoritmo de hanoi usando recursividad simple,HANOI
+Hacer un script para las torres de janohi en consola,HANOI
+Mover una torre de un lugar a otro usando un poste auxiliar,HANOI
+Explicacion de la logica de las torres de hanoi,HANOI
+Implementar una funcion recursiva para mover n discos,HANOI
+Codigo en c++ para el juego de hanoi,HANOI
+Como funciona el algoritmo de las torres de janohi,HANOI
+Pasar discos de madera entre tres estacas de metal,HANOI
+Simular el problema matematico de las torres de hanoi,HANOI
+Resolver el rompecabezas de hanoi paso a paso,HANOI
+Como evitar poner un disco grande sobre uno pequeÃ±o,HANOI
+Necesito ayuda con la tarea de las torres de janohi,HANOI
+Algoritmo para calcular movimientos de hanoi,HANOI
+Programar el acertijo de los discos y los postes,HANOI
+Mover una piramide de discos a una posicion final,HANOI
+Uso de recursion para solucionar el juego de hanoi,HANOI
+Cual es la funcion recursiva para las torres de janohi,HANOI
+Hacer un programa que muestre origen y destino de discos,HANOI
+Explicar el caso base de las torres de hanoi,HANOI
+Implementar hanoi para una cantidad dinamica de discos,HANOI
+Como resolver hanoi de forma optima,HANOI
+Codigo para el problema de las tres varillas y discos,HANOI
+Que algoritmo se usa para las torres de janohi,HANOI
+Dibujar los pasos de las torres de hanoi en pantalla,HANOI
+Algoritmo que use un poste origen un aux y un destino,HANOI
+Cuantos pasos toma resolver hanoi con 5 discos,HANOI
+Escribir una funcion void para hanoi en c++,HANOI
+Como pasar los discos de la torre a a la torre c,HANOI
+Necesito un algoritmo que resuelva el acertijo de janohi,HANOI
+Simulacion de movimientos de platos entre palos,HANOI
+Programar el juego de hanoi con entrada de usuario,HANOI
+Logica recursiva detras de las torres de hanoi,HANOI
+Pasar una torre de platos a otra varilla sin errores,HANOI
+Resolver el problema de las torres de hanoi con 3 varillas,HANOI
+Codigo de c++ para el rompecabezas de janohi,HANOI
+Metodo para mover discos de diferentes tamaÃ±os en orden,HANOI
+Calculo de movimientos de hanoi para un proyecto escolar,HANOI
+Como hacer una funcion que se llame a si misma,RECURSION
+Ejemplo de recursividad simple en c++,RECURSION
+Calcular el factorial de un numero de forma recursiva,RECURSION
+Generar la serie de fibonacci usando recursion,RECURSION
+Cual es el caso base de una funcion recursiva,RECURSION
+Como evitar un bucle infinito en una llamada recursiva,RECURSION
+Dividir un problema en subproblemas mas pequeÃ±os,RECURSION
+Programar la suma de los primeros n numeros recursivamente,RECURSION
+Resolver un laberinto mediante busqueda recursiva,RECURSION
+Como funciona la pila de llamadas en la recursion,RECURSION
+Calcular la potencia de un numero usando una funcion recursiva,RECURSION
+Invertir una cadena de texto de manera recursiva,RECURSION
+Suma de los digitos de un numero con recursion,RECURSION
+Como convertir un numero decimal a binario recursivamente,RECURSION
+Diferencia entre un ciclo for y una funcion recursiva,RECURSION
+Algoritmo recursivo para buscar un elemento en un arreglo,RECURSION
+Contar los elementos de una lista de forma recursiva,RECURSION
+Como implementar recursion doble en c++,RECURSION
+Resolver el problema de las n reinas con recursion,RECURSION
+Calcular el maximo comun divisor recursivamente,RECURSION
+Estructura de una funcion que tiene caso base y caso recursivo,RECURSION
+Uso de recursion para recorrer una estructura de datos,RECURSION
+Hacer un programa que imprima numeros del 1 al 100 con recursion,RECURSION
+Como optimizar una funcion recursiva con memoizacion,RECURSION
+Explicar que es la recursion de cola o tail recursion,RECURSION
+Calcular el area bajo la curva mediante metodos recursivos,RECURSION
+Simular el comportamiento de un espejo con funciones recursivas,RECURSION
+Programar el algoritmo de euclides de forma recursiva,RECURSION
+Como saber si una palabra es palindromo usando recursion,RECURSION
+Resolver acertijos logicos mediante llamadas recursivas,RECURSION
+Escribir un codigo que se llame a si mismo infinitamente,RECURSION
+Verificar la profundidad de una recursion en c++,RECURSION
+Convertir un proceso iterativo a uno recursivo,RECURSION
+Como manejar el desbordamiento de pila por recursion,RECURSION
+Implementar busqueda binaria de forma recursiva,RECURSION
+Recorrer un vector y sumar sus valores con recursion,RECURSION
+Problemas de rendimiento al usar demasiada recursion,RECURSION
+Como pasar parametros en una funcion recursiva correctamente,RECURSION
+Hacer una funcion recursiva que no retorne nada,RECURSION
+Calcular combinaciones y permutaciones de forma recursiva,RECURSION
+Resolver el problema de la mochila usando recursion,RECURSION
+Identificar si un problema tiene naturaleza recursiva,RECURSION
+Como visualizar las llamadas recursivas en consola,RECURSION
+Estructura logica de un algoritmo de divide y venceras,RECURSION
+Recursividad para generar todas las palabras posibles de una lista,RECURSION
+Como limpiar la pila despues de muchas llamadas recursivas,RECURSION
+Diferencia entre recursion y backtracking,RECURSION
+Programar un contador regresivo usando una funcion recursiva,RECURSION
+Como usar variables globales en una funcion que se llama a si misma,RECURSION
+Algoritmo recursivo para encontrar el camino mas corto,RECURSION
+Como ordenar una lista pequeÃ±a usando el metodo de la burbuja,SIMPLE_SORT
+Implementar el algoritmo de insercion en c++,SIMPLE_SORT
+Quiero acomodar 10 numeros de forma muy sencilla,SIMPLE_SORT
+Ordenar un arreglo haciendo que los grandes floten al final,SIMPLE_SORT
+Algoritmo de intercambio adyacente para ordenar,SIMPLE_SORT
+Como funciona el metodo de insercion directa,SIMPLE_SORT
+Necesito el codigo del ordenamiento burbuja sin tildes,SIMPLE_SORT
+Acomodar elementos uno por uno en su posicion correcta,SIMPLE_SORT
+Ordenar una baraja de cartas usando el metodo de insercion,SIMPLE_SORT
+Hacer un programa que intercambie valores si el vecino es mayor,SIMPLE_SORT
+Cual es el algoritmo de ordenamiento mas simple de todos,SIMPLE_SORT
+Implementar bubble sort para un vector de enteros,SIMPLE_SORT
+Metodo de insercion para arreglos casi ordenados,SIMPLE_SORT
+Ordenar nombres alfabeticamente con el metodo de la burbuja,SIMPLE_SORT
+Como programar un sorteo por insercion paso a paso,SIMPLE_SORT
+Necesito ordenar pocos datos sin usar mucha memoria,SIMPLE_SORT
+Diferencia entre ordenamiento burbuja e insercion,SIMPLE_SORT
+Hacer que los elementos mas pequeÃ±os se muevan al inicio,SIMPLE_SORT
+Algoritmo basico de clasificacion por intercambio,SIMPLE_SORT
+Programar una funcion que recorra el arreglo varias veces,SIMPLE_SORT
+Como implementar el metodo de la burbuja optimizado,SIMPLE_SORT
+Ordenar una lista de precios pequeÃ±a con insercion,SIMPLE_SORT
+Uso de un ciclo anidado para intercambiar valores cercanos,SIMPLE_SORT
+Quiero el codigo mas corto para ordenar un array,SIMPLE_SORT
+Como funciona la insercion de elementos en un subarreglo,SIMPLE_SORT
+Explicar el metodo de la burbuja para principiantes,SIMPLE_SORT
+Programar un clasificador de burbuja en consola,SIMPLE_SORT
+Hacer un algoritmo que inserte valores en orden,SIMPLE_SORT
+Metodo de ordenamiento para principiantes en c++,SIMPLE_SORT
+Como hacer que un numero suba como burbuja en la lista,SIMPLE_SORT
+Ordenar un vector de 5 elementos manualmente,SIMPLE_SORT
+Cual es el tiempo de ejecucion de la burbuja,SIMPLE_SORT
+Implementar el metodo de insercion para una tarea escolar,SIMPLE_SORT
+Algoritmo de ordenacion por insercion de datos,SIMPLE_SORT
+Uso de una variable temporal para intercambiar datos,SIMPLE_SORT
+Como ordenar datos de menor a mayor con burbuja,SIMPLE_SORT
+Hacer una funcion que use el metodo de insercion logica,SIMPLE_SORT
+Ordenar un conjunto de edades con ordenamiento simple,SIMPLE_SORT
+Diferencia de rendimiento entre burbuja y quicksort,SIMPLE_SORT
+Como programar el algoritmo de insercion binaria,SIMPLE_SORT
+Hacer un programa que ordene por el metodo del vecino,SIMPLE_SORT
+Uso de comparaciones directas para ordenar arreglos,SIMPLE_SORT
+Como funciona el desplazamiento de elementos en insercion,SIMPLE_SORT
+Crear un script de c++ para el metodo de la burbuja,SIMPLE_SORT
+Ordenar una lista de caracteres usando insercion simple,SIMPLE_SORT
+Cual es el caso mas lento para el ordenamiento burbuja,SIMPLE_SORT
+Implementar un ciclo while para el metodo de insercion,SIMPLE_SORT
+Acomodar numeros enteros con el algoritmo de la burbuja,SIMPLE_SORT
+Programar un metodo que compare el actual con el anterior,SIMPLE_SORT
+Como limpiar un arreglo desordenado con metodos simples,SIMPLE_SORT
+Como crear una clase base en c++,POO
+Implementar herencia entre dos clases de objetos,POO
+Que es el polimorfismo y como se usa,POO
+Definir un metodo virtual puro para una interfaz,POO
+Crear un objeto a partir de una clase en c++,POO
+Uso de constructores y destructores en objetos,POO
+Como heredar atributos de una clase padre a una hija,POO
+Ejemplo de funciones virtuales para polimorfismo,POO
+Necesito una estructura de programacion orientada a objetos,POO
+Como encapsular datos dentro de una clase,POO
+Diferencia entre una clase y una estructura en c++,POO
+Implementar una jerarquia de clases para vehiculos,POO
+Sobreescribir un metodo de la clase base en la clase hija,POO
+Como usar el modificador de acceso protected en herencia,POO
+Crear una instancia de una clase con el operador new,POO
+Uso de abstraccion para modelar problemas del mundo real,POO
+Como hacer que un metodo se comporte diferente en cada objeto,POO
+Hacer una clase abstracta que no se pueda instanciar,POO
+Reutilizar codigo mediante el uso de herencia simple,POO
+Programar un sistema usando objetos y metodos,POO
+Como pasar objetos como parametros a una funcion,POO
+Definir una clase hija que herede de una clase animal,POO
+Uso de polimorfismo en tiempo de ejecucion con punteros,POO
+Como funciona el puntero this en una clase de c++,POO
+Hacer un programa con herencia multiple si es necesario,POO
+Como organizar mi codigo usando clases y objetos,POO
+Implementar setters y getters para proteger mis datos,POO
+Explicar el concepto de clase y objeto para principiantes,POO
+Como llamar al constructor de la clase padre,POO
+Crear una coleccion de objetos de diferentes tipos,POO
+Uso de interfaces mediante clases abstractas puras,POO
+Como ocultar la implementacion interna de un objeto,POO
+Diferencia entre herencia y composicion en poo,POO
+Hacer que una funcion acepte cualquier objeto derivado,POO
+Programar una clase con miembros estaticos,POO
+Como liberar la memoria de un objeto con el destructor,POO
+Uso de plantillas o templates con clases en c++,POO
+Crear un diagrama de clases para mi proyecto escolar,POO
+Como funcionan los metodos virtuales en la tabla vtable,POO
+Implementar una clase persona con herencia a empleado,POO
+Hacer que un objeto responda a mensajes de forma distinta,POO
+Como definir una clase amiga o friend class,POO
+Uso de la palabra reservada override en c++,POO
+Crear un sistema de gestion de usuarios con objetos,POO
+Como modelar atributos y comportamientos en una clase,POO
+Diferencia entre polimorfismo estatico y dinamico,POO
+Hacer un programa de geometria usando herencia de formas,POO
+Como declarar un objeto de forma estatica en el stack,POO
+Uso de herencia para evitar duplicar codigo en mi programa,POO
+Como funciona la visibilidad private en clases derivadas,POO
+Poner libros uno encima de otro en un estante vertical,STACK
+"Ultimo en entrar, primero en salir (LIFO)",STACK
+Quitar el plato de hasta arriba de una pila sucia,STACK
+Añadir una carta al tope del mazo de juego,STACK
+Desapilar cajas en un almacen de forma vertical,STACK
+Usar una estructura para revertir el orden de una frase,STACK
+El historial de navegacion funciona como una pila de paginas,STACK
+Guardar platos uno sobre otro en la cocina,STACK
+Sistema de deshacer o undo en un editor de texto,STACK
+Manejo de llamadas a funciones dentro de la memoria del sistema,STACK
+"Primero en entrar, primero en salir (FIFO)",QUEUE
+Hacer fila para pagar en el supermercado de San Juan,QUEUE
+Fila de impresion para procesar documentos en orden de llegada,QUEUE
+Cola de espera para entrar a un servidor de videojuegos saturado,QUEUE
+Atender clientes por riguroso turno segun fueron llegando,QUEUE
+Programar una fila de mensajes en una aplicacion de chat,QUEUE
+Fila de espera para el autobus en la parada local,QUEUE
+Gestion de procesos en el sistema operativo segun su llegada,QUEUE
+Servir pedidos en un restaurante siguiendo el orden de la orden,QUEUE
+Organizar una cola de personas para entrar a la sala del cine,QUEUE
+Ordenar datos con el metodo de la burbuja que es muy ineficiente,SIMPLE_SORT
+Usar bubble sort para acomodar una lista pequeña de numeros,SIMPLE_SORT
+Necesito el codigo de ordenamiento simple por intercambio de vecinos,SIMPLE_SORT
+Acomodar elementos usando el algoritmo de burbuja paso a paso,SIMPLE_SORT
+Dame un ejemplo de ordenacion lenta tipo burbuja para principiantes,SIMPLE_SORT
+Crear una jerarquia de clases donde una subclase herede de una base,POO
+Implementar polimorfismo y herencia entre clases,POO
+Estructura de programacion orientada a objetos con metodos virtuales,POO
+Definir una clase base y que otras clases derivadas hereden sus atributos,POO
+Codigo C++ que use pilares de POO como abstraccion y herencia,POO
